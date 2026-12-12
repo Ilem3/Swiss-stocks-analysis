@@ -49,3 +49,6 @@ To ensure valid statistical inference, the regression residuals undergo full eco
 * **Autocorrelation:** **Durbin-Watson** test statistic to detect serial correlation in monthly return residuals.
 * **Multicollinearity:** **Variance Inflation Factor (VIF)** to assess collinearity between SMI returns and Brent Crude Oil changes.
 * **Heteroskedasticity Detection & Correction:** Residual spread diagnostics followed by heteroskedasticity-consistent robust standard errors (HC) / variance adjustments to ensure reliable $t$-statistics and $p$-values.
+
+---
+For further details, refer to the `report.pdf` file
